@@ -1,0 +1,14 @@
+{
+  "name": "viceverse",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=client",
+    "start": "node server/server.js",
+    "dev": "npm run dev --workspace=client"
+  }
+}
